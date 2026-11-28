@@ -501,6 +501,7 @@
 | [0182-duplicate-emails](https://github.com/Shubhamrajput46/Leetcode-Solutions/tree/master/0182-duplicate-emails) |
 | [0183-customers-who-never-order](https://github.com/Shubhamrajput46/Leetcode-Solutions/tree/master/0183-customers-who-never-order) |
 | [0184-department-highest-salary](https://github.com/Shubhamrajput46/Leetcode-Solutions/tree/master/0184-department-highest-salary) |
+| [0185-department-top-three-salaries](https://github.com/Shubhamrajput46/Leetcode-Solutions/tree/master/0185-department-top-three-salaries) |
 | [0584-find-customer-referee](https://github.com/Shubhamrajput46/Leetcode-Solutions/tree/master/0584-find-customer-referee) |
 | [0595-big-countries](https://github.com/Shubhamrajput46/Leetcode-Solutions/tree/master/0595-big-countries) |
 | [1148-article-views-i](https://github.com/Shubhamrajput46/Leetcode-Solutions/tree/master/1148-article-views-i) |
