@@ -25,6 +25,7 @@
 | [0074-search-a-2d-matrix](https://github.com/Shubhamrajput46/Leetcode-Solutions/tree/master/0074-search-a-2d-matrix) |
 | [0075-sort-colors](https://github.com/Shubhamrajput46/Leetcode-Solutions/tree/master/0075-sort-colors) |
 | [0078-subsets](https://github.com/Shubhamrajput46/Leetcode-Solutions/tree/master/0078-subsets) |
+| [0079-word-search](https://github.com/Shubhamrajput46/Leetcode-Solutions/tree/master/0079-word-search) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/Shubhamrajput46/Leetcode-Solutions/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/Shubhamrajput46/Leetcode-Solutions/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0088-merge-sorted-array](https://github.com/Shubhamrajput46/Leetcode-Solutions/tree/master/0088-merge-sorted-array) |
@@ -308,6 +309,7 @@
 | [0032-longest-valid-parentheses](https://github.com/Shubhamrajput46/Leetcode-Solutions/tree/master/0032-longest-valid-parentheses) |
 | [0049-group-anagrams](https://github.com/Shubhamrajput46/Leetcode-Solutions/tree/master/0049-group-anagrams) |
 | [0058-length-of-last-word](https://github.com/Shubhamrajput46/Leetcode-Solutions/tree/master/0058-length-of-last-word) |
+| [0079-word-search](https://github.com/Shubhamrajput46/Leetcode-Solutions/tree/master/0079-word-search) |
 | [0115-distinct-subsequences](https://github.com/Shubhamrajput46/Leetcode-Solutions/tree/master/0115-distinct-subsequences) |
 | [0125-valid-palindrome](https://github.com/Shubhamrajput46/Leetcode-Solutions/tree/master/0125-valid-palindrome) |
 | [0131-palindrome-partitioning](https://github.com/Shubhamrajput46/Leetcode-Solutions/tree/master/0131-palindrome-partitioning) |
@@ -453,6 +455,7 @@
 | [0054-spiral-matrix](https://github.com/Shubhamrajput46/Leetcode-Solutions/tree/master/0054-spiral-matrix) |
 | [0073-set-matrix-zeroes](https://github.com/Shubhamrajput46/Leetcode-Solutions/tree/master/0073-set-matrix-zeroes) |
 | [0074-search-a-2d-matrix](https://github.com/Shubhamrajput46/Leetcode-Solutions/tree/master/0074-search-a-2d-matrix) |
+| [0079-word-search](https://github.com/Shubhamrajput46/Leetcode-Solutions/tree/master/0079-word-search) |
 | [0835-image-overlap](https://github.com/Shubhamrajput46/Leetcode-Solutions/tree/master/0835-image-overlap) |
 | [1672-richest-customer-wealth](https://github.com/Shubhamrajput46/Leetcode-Solutions/tree/master/1672-richest-customer-wealth) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/Shubhamrajput46/Leetcode-Solutions/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
@@ -624,6 +627,7 @@
 ## Depth-First Search
 |  |
 | ------- |
+| [0079-word-search](https://github.com/Shubhamrajput46/Leetcode-Solutions/tree/master/0079-word-search) |
 | [0094-binary-tree-inorder-traversal](https://github.com/Shubhamrajput46/Leetcode-Solutions/tree/master/0094-binary-tree-inorder-traversal) |
 | [0098-validate-binary-search-tree](https://github.com/Shubhamrajput46/Leetcode-Solutions/tree/master/0098-validate-binary-search-tree) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/Shubhamrajput46/Leetcode-Solutions/tree/master/0104-maximum-depth-of-binary-tree) |
@@ -663,6 +667,7 @@
 | [0039-combination-sum](https://github.com/Shubhamrajput46/Leetcode-Solutions/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/Shubhamrajput46/Leetcode-Solutions/tree/master/0040-combination-sum-ii) |
 | [0078-subsets](https://github.com/Shubhamrajput46/Leetcode-Solutions/tree/master/0078-subsets) |
+| [0079-word-search](https://github.com/Shubhamrajput46/Leetcode-Solutions/tree/master/0079-word-search) |
 | [0131-palindrome-partitioning](https://github.com/Shubhamrajput46/Leetcode-Solutions/tree/master/0131-palindrome-partitioning) |
 | [0216-combination-sum-iii](https://github.com/Shubhamrajput46/Leetcode-Solutions/tree/master/0216-combination-sum-iii) |
 | [0301-remove-invalid-parentheses](https://github.com/Shubhamrajput46/Leetcode-Solutions/tree/master/0301-remove-invalid-parentheses) |
