@@ -1,31 +1,38 @@
 class Solution:
-    def addTwoNumbers(self, head1, head2):
-        curr1=head1
-        curr2=head2
-        
-        ans=ListNode(-1)
-        c=0
-        curr3=ans
-        while curr1!=None or curr2 !=None:
-            total=c
-            c=0
-            if curr1 !=None:
-                total +=curr1.val
-                curr1=curr1.next
-            if curr2 !=None:
-                total +=curr2.val
-                curr2=curr2.next
+    def addTwoNumbers(self, l1, l2):
 
-            if total>9:
-                c=1
-                total -=10
-            newNode=ListNode(total)
-            curr3.next=newNode
+        head = ListNode(0)
+        current = head
+        carry = 0
 
-            curr3 = curr3.next
+        while l1 is not None or l2 is not None or carry != 0:
 
-        if c>0:
-            newNode=ListNode(c)
-            curr3.next=newNode
-        return ans.next
+            num1 = 0
+            num2 = 0
 
+            if l1 is not None:
+                num1 = l1.val
+            else:
+                num1 = 0
+
+            if l2 is not None:
+                num2 = l2.val
+            else:
+                num2 = 0
+
+            total = num1 + num2 + carry
+
+            digit = total % 10
+            carry = total // 10
+
+            newNode = ListNode(digit)
+            current.next = newNode
+            current = current.next
+
+            if l1 is not None:
+                l1 = l1.next
+
+            if l2 is not None:
+                l2 = l2.next
+
+        return head.next
